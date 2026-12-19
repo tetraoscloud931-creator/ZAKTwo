@@ -15,6 +15,9 @@
   <a href="https://github.com/tetraoscloud931-creator/ZAKTwo/releases/latest">
     <img alt="Latest release" src="https://img.shields.io/github/v/release/tetraoscloud931-creator/ZAKTwo?style=for-the-badge&label=Latest&labelColor=1f1f23&color=ff6a1a" />
   </a>
+  <a href="https://zaktwo.onrender.com">
+    <img alt="Website" src="https://img.shields.io/badge/Website-Visit-ff6a1a?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="https://github.com/tetraoscloud931-creator/ZAKTwo/releases">
     <img alt="All releases" src="https://img.shields.io/badge/Releases-Download-1f1f23?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -193,7 +196,7 @@ Product / Company name
 <div align="center">
 
 **ZAKTwo** — built by **mmk (Zaktwo)**  
-<sub>Public releases only. The app checks this repository for updates.</sub>
+<sub><a href="https://zaktwo.onrender.com">Website</a> · Public releases only. The app checks this repository for updates.</sub>
 
 </div>
 
