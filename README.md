@@ -39,6 +39,22 @@
 
 <br/>
 
+## 🖥️ Platforms
+
+<div align="center">
+
+| Platform | Status |
+|---|---|
+| 🖥️ **Desktop (Windows)** | ✅ **Available now** |
+| 🍎 **macOS** | ⏳ Coming soon |
+| 🤖 **Android** | ⏳ Coming soon |
+| 📱 **iPhone (iOS)** | ⏳ Coming soon |
+| 📺 **TV** | ⏳ Coming soon |
+
+</div>
+
+<br/>
+
 ## ⚡ Why ZAKTwo?
 
 Windows File Explorer is fine for light folders. ZAKTwo is for the moment it isn't.
@@ -180,4 +196,5 @@ Product / Company name
 <sub>Public releases only. The app checks this repository for updates.</sub>
 
 </div>
+
 
