@@ -46,13 +46,14 @@
 
 <div align="center">
 
-| Platform | Status |
-|---|---|
-| 🖥️ **Desktop (Windows)** | ✅ **Available now** |
-| 🍎 **macOS** | ⏳ Coming soon |
-| 🤖 **Android** | ⏳ Coming soon |
-| 📱 **iPhone (iOS)** | ⏳ Coming soon |
-| 📺 **TV** | ⏳ Coming soon |
+| Platform | Status | Notes |
+|---|---|---|
+| 🖥️ **Windows (Desktop)** | ✅ **Available now** | Full release — download, install, and use it today. |
+| 🐧 **Linux** | ⏳ **Coming soon** | Native build planned for Linux desktops. |
+| 🍎 **macOS** | ⏳ **Coming soon** | A proper Mac version, not a rough port. |
+| 🤖 **Android** | ⏳ **Coming soon** | File management built for phones and tablets. |
+| 📱 **iPhone (iOS)** | ⏳ **Coming soon** | A clean ZAKTwo experience for iPhone. |
+| 📺 **TV** | ⏳ **Coming soon** | Browse files and media comfortably on the big screen. |
 
 </div>
 
